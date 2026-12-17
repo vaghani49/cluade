@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "catalog-image-prep"
+version = "0.1.0"
+description = "Local, repeatable batch preparation of storefront product images"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10.4"]
+license = "MIT"
+
+[project.scripts]
+catalog-image-prep = "catalog_image_prep:main"
+
+[tool.setuptools]
+py-modules = ["catalog_image_prep"]
